@@ -6,7 +6,7 @@ from sklearn.metrics import classification_report, confusion_matrix
 import pandas as pd, numpy as np, matplotlib.pyplot as plt
 
 # Load the dataset
-diabetes_df = pd.read_csv("diabetes_clean.csv")
+diabetes_df = pd.read_csv("d_diabetes_clean.csv")
 
 X = diabetes_df.drop(["pregnancies","glucose","diastolic","triceps","insulin","dpf","diabetes"], axis=1).values
 y = diabetes_df["diabetes"].values
