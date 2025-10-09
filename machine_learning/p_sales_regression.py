@@ -1,6 +1,6 @@
 import numpy as np, pandas as pd
 
-sales_df = pd.read_csv("advertising_and_sales_clean.csv")
+sales_df = pd.read_csv("d_advertising_and_sales_clean.csv")
 
 # Create X from the radio column's values
 X = sales_df['radio'].values
